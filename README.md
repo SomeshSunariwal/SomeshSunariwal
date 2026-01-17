@@ -5,40 +5,9 @@
 
 📍 Kishangarh, Rajasthan, India  
 📧 **someshsunariwal@gmail.com**  
-💼 [LinkedIn](https://linkedin.com) | 🧑‍💻 [GitHub](https://github.com)
-
----
-
-## 🧠 About Me
-
-I’m a **Software Engineer with 4+ years of experience** building **scalable, highly available backend systems**.  
-I enjoy working on **cloud infrastructure, automation, and system design**, and turning complex problems into reliable production solutions.
-
-I’ve worked on **Tier-1 services**, **multi-region AWS infrastructure**, and **large-scale platform migrations** impacting real users.
-
----
-
-## 🏢 Experience
-
-### Amazon India  
-**Software Engineer I** · *May 2022 – Feb 2025* · Gurugram  
-🏆 *Received Amazon accolade for setting up complete regional infrastructure.*
-
----
-
-### EagleView India  
-**Software Engineer I** · *Aug 2020 – May 2022* · Bangalore  
-
-🏆 *Above & Beyond – Golden Eagle Award (Database Encryption)*  
-🏆 *Above & Beyond Award (New Product Contribution)*
+💼 [LinkedIn](https://www.linkedin.com/in/somesh-sunariwal-a78bb816a) | 🧑‍💻 [GitHub](https://github.com/SomeshSunariwal)
 
 
-## 🎓 Education
-
-**National Institute of Technology, Srinagar**  
-🎓 *B.Tech in Electronics & Communication Engineering*  
-📊 **CGPA: 7.4 / 10**  
-📅 *2016 – 2020*
 
 ---
 
@@ -72,6 +41,24 @@ I’ve worked on **Tier-1 services**, **multi-region AWS infrastructure**, and *
 ![PgAdmin](https://img.shields.io/badge/PgAdmin-336791?style=flat&logo=postgresql&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/DBeaver-372923?style=flat&logo=dbeaver&logoColor=white)
 
+---
+
+## 🏢 Experience & 🎓 Education
+
+| 🏢 Company / Institute | 💼 Role / Degree | 📅 Duration & Highlights |
+|----------------------|------------------|--------------------------|
+| **Amazon India** | Software Engineer I | May 2022 – Feb 2025<br>📍 Gurugram<br>🏆 Amazon accolade for setting up complete regional infrastructure |
+| **EagleView India** | Software Engineer I | Aug 2020 – May 2022<br>📍 Bangalore<br>🏆 Above & Beyond – Golden Eagle Award (Database Encryption)<br>🏆 Above & Beyond Award (New Product Contribution) |
+| **National Institute of Technology, Srinagar** | B.Tech – Electronics & Communication Engineering | 2016 – 2020<br>📊 CGPA: **7.4 / 10** |
+
+---
+
+## 🧠 About Me
+
+I’m a **Software Engineer with 4+ years of experience** building **scalable, highly available backend systems**.  
+I enjoy working on **cloud infrastructure, automation, and system design**, and turning complex problems into reliable production solutions.
+
+I’ve worked on **Tier-1 services**, **multi-region AWS infrastructure**, and **large-scale platform migrations** impacting real users.
 
 ---
 
@@ -87,8 +74,6 @@ I’ve worked on **Tier-1 services**, **multi-region AWS infrastructure**, and *
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SomeshSunariwal&theme=default" />
 </p>
-
-
 
 ## 🌱 Currently Exploring
 
