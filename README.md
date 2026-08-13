@@ -47,6 +47,7 @@
 
 | 🏢 Company / Institute | 💼 Role / Degree | 📅 Duration & Highlights |
 |----------------------|------------------|--------------------------|
+| **Accenture India** | Packaged App Development Senior Analyst | Mar 2026 – Current <br>📍 Bengaluru<br>🏆 Contributed In Product Launch and Developed Functionality  |
 | **Amazon India** | Software Engineer I | May 2022 – Feb 2025<br>📍 Gurugram<br>🏆 Amazon accolade for setting up complete regional infrastructure |
 | **EagleView India** | Software Engineer I | Aug 2020 – May 2022<br>📍 Bangalore<br>🏆 Above & Beyond – Golden Eagle Award (Database Encryption)<br>🏆 Above & Beyond Award (New Product Contribution) |
 | **National Institute of Technology, Srinagar** | B.Tech – Electronics & Communication Engineering | 2016 – 2020<br>📊 CGPA: **7.4 / 10** |
